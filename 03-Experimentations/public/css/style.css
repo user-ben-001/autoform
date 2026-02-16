@@ -1,0 +1,29 @@
+body {
+  background-color: darkslategrey;
+  color: beige;
+}
+
+header {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+
+  .col-head {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+  }
+}
+
+button {
+    background-color: darkslateblue;
+    border: none;
+    color: beige;
+    padding: 2px 1em;
+    cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: beige;
+}
